@@ -840,8 +840,8 @@
     "maxPax": 1,
     "maxCargo": 200,
     "fuelCapacity": 46,
-    "speed": 102,
-    "GPH": 20,
+    "speed": 90,
+    "GPH": 15,
     "fuelType": 0,
     "maxKg": 277
   },
@@ -916,6 +916,15 @@
     "GPH": 250,
     "fuelType": 1,
     "maxKg": 11455
+  },
+  "Bombardier Global 6000": {
+    "maxPax": 15,
+    "maxCargo": 500,
+    "fuelCapacity": 6731,
+    "speed": 500,
+    "GPH": 650,
+    "fuelType": 1,
+    "maxKg": 21287
   },
   "Bombardier Lear 60": {
     "maxPax": 9,
@@ -1452,8 +1461,8 @@
     "maxPax": 14,
     "maxCargo": 500,
     "fuelCapacity": 5321,
-    "speed": 480,
-    "GPH": 600,
+    "speed": 466,
+    "GPH": 430,
     "fuelType": 1,
     "maxKg": 16125
   },
@@ -2977,6 +2986,15 @@
     "GPH": 25,
     "fuelType": 0,
     "maxKg": 1184
+  },
+  "Piper PA-31 Navajo Chieftain": {
+    "maxPax": 9,
+    "maxCargo": 1139,
+    "fuelCapacity": 192,
+    "speed": 206,
+    "GPH": 36,
+    "fuelType": 0,
+    "maxKg": 1139
   },
   "Piper PA-31T Cheyenne II": {
     "maxPax": 5,
